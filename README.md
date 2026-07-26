@@ -11,15 +11,17 @@
 ### Support the work
 
 [![GitHub Sponsors](https://img.shields.io/badge/GitHub-Sponsor-00FF41?style=for-the-badge&logo=githubsponsors&logoColor=black)](https://github.com/sponsors/ReconGrunt)
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-Buy_a_coffee-00FF41?style=for-the-badge&logo=kofi&logoColor=black)](https://ko-fi.com/recongrunt)
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-Support-00FF41?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/recongrunt)
 [![Bitcoin](https://img.shields.io/badge/Bitcoin-Donate-00FF41?style=for-the-badge&logo=bitcoin&logoColor=black)](https://mempool.space/address/bc1qavy2wdhgpvqturn5he76mxclqr0a3vhg9sj4l8)
+[![Ethereum](https://img.shields.io/badge/Ethereum-Donate-00FF41?style=for-the-badge&logo=ethereum&logoColor=black)](https://etherscan.io/address/0x481be1838e6B51B1a4013633877Bd967E2484694)
+[![Litecoin](https://img.shields.io/badge/Litecoin-Donate-00FF41?style=for-the-badge&logo=litecoin&logoColor=black)](https://blockchair.com/litecoin/address/ltc1qpj3ppsgcdvx5yara9suljeq83t32macr8pe2yt)
+[![Bitcoin Cash](https://img.shields.io/badge/Bitcoin_Cash-Donate-00FF41?style=for-the-badge&logo=bitcoincash&logoColor=black)](https://blockchair.com/bitcoin-cash/address/qzl3a9emduev23nuh6wvk2nzwl5gguc9egmg83ae5a)
 
-**Bitcoin (BTC, native SegWit)**
-
-```
-bc1qavy2wdhgpvqturn5he76mxclqr0a3vhg9sj4l8
-```
+| Coin | Address |
+|---|---|
+| Bitcoin (BTC, native SegWit) | `bc1qavy2wdhgpvqturn5he76mxclqr0a3vhg9sj4l8` |
+| Ethereum (ETH) | `0x481be1838e6B51B1a4013633877Bd967E2484694` |
+| Litecoin (LTC, native SegWit) | `ltc1qpj3ppsgcdvx5yara9suljeq83t32macr8pe2yt` |
+| Bitcoin Cash (BCH) | `bitcoincash:qzl3a9emduev23nuh6wvk2nzwl5gguc9egmg83ae5a` |
 
 *Everything I publish stays free and open source. Support funds development time,
 test hardware, and the legal costs of researching surveillance infrastructure —
