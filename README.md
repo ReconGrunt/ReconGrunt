@@ -13,6 +13,13 @@
 [![GitHub Sponsors](https://img.shields.io/badge/GitHub-Sponsor-00FF41?style=for-the-badge&logo=githubsponsors&logoColor=black)](https://github.com/sponsors/ReconGrunt)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Buy_a_coffee-00FF41?style=for-the-badge&logo=kofi&logoColor=black)](https://ko-fi.com/recongrunt)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-Support-00FF41?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/recongrunt)
+[![Bitcoin](https://img.shields.io/badge/Bitcoin-Donate-00FF41?style=for-the-badge&logo=bitcoin&logoColor=black)](https://mempool.space/address/bc1qavy2wdhgpvqturn5he76mxclqr0a3vhg9sj4l8)
+
+**Bitcoin (BTC, native SegWit)**
+
+```
+bc1qavy2wdhgpvqturn5he76mxclqr0a3vhg9sj4l8
+```
 
 *Everything I publish stays free and open source. Support funds development time,
 test hardware, and the legal costs of researching surveillance infrastructure —
