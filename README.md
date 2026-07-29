@@ -10,7 +10,6 @@
 
 ### Support the work
 
-[![GitHub Sponsors](https://img.shields.io/badge/GitHub-Sponsor-00FF41?style=for-the-badge&logo=githubsponsors&logoColor=black)](https://github.com/sponsors/ReconGrunt)
 [![Bitcoin](https://img.shields.io/badge/Bitcoin-Donate-00FF41?style=for-the-badge&logo=bitcoin&logoColor=black)](https://mempool.space/address/bc1qavy2wdhgpvqturn5he76mxclqr0a3vhg9sj4l8)
 [![Ethereum](https://img.shields.io/badge/Ethereum-Donate-00FF41?style=for-the-badge&logo=ethereum&logoColor=black)](https://etherscan.io/address/0x481be1838e6B51B1a4013633877Bd967E2484694)
 [![Litecoin](https://img.shields.io/badge/Litecoin-Donate-00FF41?style=for-the-badge&logo=litecoin&logoColor=black)](https://blockchair.com/litecoin/address/ltc1qpj3ppsgcdvx5yara9suljeq83t32macr8pe2yt)
