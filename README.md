@@ -24,6 +24,6 @@
 
 *Everything I publish stays free and open source. Support funds development time,
 test hardware, and the legal costs of researching surveillance infrastructure —
-it never gates a feature.*
+it never gates a feature but does help me dedicate more time. Thank you all <3*
 
 </div>
